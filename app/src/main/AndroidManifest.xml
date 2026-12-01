@@ -9,13 +9,13 @@
     <uses-feature android:name="android.hardware.location" android:required="false" />
 
     <application
-        android:name=".StellarApp"
+        android:name=".CobaltduskApp"
         android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Stellar">
+        android:theme="@style/Theme.Cobaltdusk">
 
         <activity
             android:name=".MainActivity"

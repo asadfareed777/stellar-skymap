@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Stellar: live sky map for Android" width="100%"/>
+  <img src="docs/banner.png" alt="Cobaltdusk: live sky map for Android" width="100%"/>
 </p>
 
-<h1 align="center">Stellar: Live Sky Map for Android</h1>
+<h1 align="center">Cobaltdusk: Live Sky Map for Android</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white"/>
@@ -13,20 +13,20 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/asadfareed777/stellar-skymap/releases/latest">
+  <a href="https://github.com/asadfareed777/cobaltdusk-skymap/releases/latest">
     <img src="https://img.shields.io/badge/Download-APK-7C8CFF?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/>
   </a>
   &nbsp;
-  <a href="https://github.com/asadfareed777/stellar-skymap/actions/workflows/android.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/asadfareed777/stellar-skymap/android.yml?branch=main&style=for-the-badge&label=CI" alt="CI status"/>
+  <a href="https://github.com/asadfareed777/cobaltdusk-skymap/actions/workflows/android.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/asadfareed777/cobaltdusk-skymap/android.yml?branch=main&style=for-the-badge&label=CI" alt="CI status"/>
   </a>
 </p>
 
-Point your phone at the sky and Stellar shows what's there: stars, constellations, the Moon and the planets, in real time. Everything is computed on the device from published astronomical algorithms. There's no network, no API keys and no data downloads.
+Point your phone at the sky and Cobaltdusk shows what's there: stars, constellations, the Moon and the planets, in real time. Everything is computed on the device from published astronomical algorithms. There's no network, no API keys and no data downloads.
 
 ## Demo
 
-<p align="center"><img src="docs/demo.gif" alt="Stellar demo" width="320"/></p>
+<p align="center"><img src="docs/demo.gif" alt="Cobaltdusk demo" width="320"/></p>
 
 ## Screens
 
@@ -62,7 +62,7 @@ All of it lives in `:astro`, a pure Kotlin module with no Android dependencies.
 ## Architecture
 
 ```
-stellar/
+cobaltdusk/
 ├── astro/                 # pure Kotlin: time, coordinates, Sun/Moon/planets, catalogue, projection
 │   └── src/test/          # verified against worked examples from Meeus, "Astronomical Algorithms"
 └── app/
@@ -91,8 +91,8 @@ stellar/
 ## Getting started
 
 ```bash
-git clone https://github.com/asadfareed777/stellar-skymap.git
-cd stellar-skymap
+git clone https://github.com/asadfareed777/cobaltdusk-skymap.git
+cd cobaltdusk-skymap
 ./gradlew assembleDebug
 ```
 

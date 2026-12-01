@@ -1,4 +1,4 @@
-# Showcase kit for Stellar
+# Showcase kit for Cobaltdusk
 
 ## Images & video
 | File | Use |
@@ -17,7 +17,7 @@
 
 ## LinkedIn post
 
-> 🔭 **New portfolio project: Stellar, a live sky map for Android**
+> 🔭 **New portfolio project: Cobaltdusk, a live sky map for Android**
 >
 > Point your phone at the sky and see what's there: stars, constellations, the Moon and planets, live.
 >
@@ -29,12 +29,12 @@
 >
 > Fun fact: the screenshots are the real sky over Lahore on 26 Nov 2026, and time travel reveals that night's Jupiter–Mars pairing in Leo. 🪐
 >
-> Code 👉 https://github.com/asadfareed777/stellar-skymap
+> Code 👉 https://github.com/asadfareed777/cobaltdusk-skymap
 >
 > #AndroidDev #Kotlin #JetpackCompose #Astronomy #MobileDevelopment #Sensors
 
 ## LinkedIn "Projects" entry
-**Stellar: Live Sky Map (Android)**
+**Cobaltdusk: Live Sky Map (Android)**
 Sensor-driven sky map that identifies stars, planets and constellations in real time, fully offline. Pure-Kotlin astronomy engine (Meeus algorithms, JPL Keplerian elements) with unit tests against reference values; custom stereographic renderer in Compose Canvas; rotation-vector sensor fusion; time travel and rise/set predictions. Tech: Kotlin, Jetpack Compose, Coroutines/Flow, Hilt, Android sensors, GitHub Actions.
 
 ## Fiverr portfolio item

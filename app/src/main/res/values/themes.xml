@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Stellar</string>
-    <color name="stellar_space">#FF05070F</color>
+    <string name="app_name">Cobaltdusk</string>
+    <color name="cobaltdusk_space">#FF05070F</color>
 
-    <style name="Theme.Stellar" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/stellar_space</item>
+    <style name="Theme.Cobaltdusk" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/cobaltdusk_space</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>

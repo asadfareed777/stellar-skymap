@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Stellar"
+rootProject.name = "Cobaltdusk"
 include(":app", ":astro")
